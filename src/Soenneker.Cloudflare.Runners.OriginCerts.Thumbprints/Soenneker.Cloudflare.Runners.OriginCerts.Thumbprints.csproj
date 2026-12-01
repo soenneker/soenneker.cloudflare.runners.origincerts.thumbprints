@@ -43,8 +43,8 @@
 
     <ItemGroup>
         <PackageReference Include="Soenneker.Cloudflare.OriginCerts.Fetcher" Version="11.0.237" />
-        <PackageReference Include="Soenneker.Extensions.LoggerConfiguration" Version="11.0.1483" />
+        <PackageReference Include="Soenneker.Extensions.LoggerConfiguration" Version="11.0.1484" />
         <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
-        <PackageReference Include="Soenneker.Managers.Runners" Version="11.0.2770" />
+        <PackageReference Include="Soenneker.Managers.Runners" Version="11.0.2776" />
     </ItemGroup>
 </Project>
